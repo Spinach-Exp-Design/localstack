@@ -313,7 +313,7 @@ pydantic-core==2.23.3
     # via pydantic
 pygments==2.18.0
     # via rich
-pymongo==4.8.0
+pymongo==4.18.3
     # via localstack-core
 pyopenssl==24.2.1
     # via
