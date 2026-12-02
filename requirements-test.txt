@@ -147,7 +147,7 @@ h2==4.1.0
     #   httpx
     #   hypercorn
     #   localstack-twisted
-hpack==4.0.0
+hpack==4.2.0
     # via h2
 httpcore==1.0.5
     # via httpx
