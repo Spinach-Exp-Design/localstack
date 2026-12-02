@@ -54,7 +54,7 @@ h2==4.1.0
     # via
     #   hypercorn
     #   localstack-twisted
-hpack==4.0.0
+hpack==4.2.0
     # via h2
 hypercorn==0.17.3
     # via localstack-core (pyproject.toml)
